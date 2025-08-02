@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form and Text input</title>
+</head>
+<body>
+    <!-- HTTP action: GET, POST, PUT, DELETE -->
+    <form action="server.com/route" method="post">
+        <label for="username">username</label>
+        <input type="text" id="username">
+        <br>
+        <label for="">password</label>
+        <input type="password" name="password" id="password">
+        <input type="submit" value="submit">
+    </form>
+
+    <h2>sign up with email</h2>
+    <form action="server.com/route" method="post">
+        <label for="email">email</label>
+        <input type="email" name="email" id="email">
+        <br>
+        <label for="">password</label>
+        <input type="password" name="password" id="password">
+        <input type="submit" value="submit">
+    </form>
+</body>
+</html>
